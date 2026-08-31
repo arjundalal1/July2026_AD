@@ -1,0 +1,25 @@
+if you have problem of big size of terraform file can't push to remote repo and show out of memmory of disk so see command and run 
+ 
+
+# cat > .gitignore << 'EOF'
+# .terraform/
+# *.tfstate
+# *.tfstate.*
+# *.tfvars
+# *.tfvars.json
+# crash.log
+# crash.*.log
+# EOF
+
+# rm -rf .terraform
+# rm -rf .git
+
+# git init
+# git add .
+# git status
+# git commit -m "Initial Terraform project"
+
+# git branch -M Proj
+# git remote add origin git@github.com:arjundalal1/July2026_AD.git
+
+# git push -u origin Proj
